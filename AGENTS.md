@@ -159,11 +159,13 @@ Board: GitHub Project "Akib HQ" (fields: Purpose, Stage, Agent, Type, Risk, Cost
 
 ## This project
 
-- **Purpose:** coursework (secondary: portfolio). See the purpose table above for what
-  "done" means.
-- **What it is:** (one sentence)
-- **Stack:**
-- **Run:** `...`
-- **Test / verify:** `...`
-- **Deploy / demo:**
-- **Notes for agents:** anything non-obvious about this codebase.
+- **Purpose:** coursework (secondary: portfolio). CS3483 Multimodal Interface Design. Status:
+  frozen; change only for portfolio polish.
+- **What it is:** Culinary Companion, a hands-free recipe app: step through recipes with hand
+  gestures or voice, steps read aloud, kitchen timers, shopping list.
+- **Stack:** Vite + React + TypeScript, MediaPipe Tasks Vision for gestures, Web Speech APIs.
+- **Run:** `npm install && npm run dev`
+- **Test / verify:** `npm run typecheck && npm run lint && npm test`
+- **Deploy / demo:** Vercel, https://culnary-companion-bhy9.vercel.app
+- **Notes for agents:** design direction is in `DESIGN.md` ("The Pass"). Recipes come from the
+  Wikibooks Cookbook with recorded sources; do not invent recipe facts.
